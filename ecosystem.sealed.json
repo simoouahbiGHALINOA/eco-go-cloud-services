@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-go-cloud-services",
+  "iv": "pyP3a38ONvS2la7c",
+  "authTag": "e1sPt-blUIi1RJnSSq1VFQ",
+  "ciphertext": "nM9GfbbXL0D7YWp4V9Z0ArRLi-jNP18xrXlZfRQJY2suxlSQoJUuNYRSpUiZ5uIqIPXsT-44yfNyVOgiMNO1QdsFMXBURIf36U45ZmR46GQ5fqbCApxGhAOAwDkqHgc6koAio8qoi8PjRWbG4ZQVQc4bXuIVPfYk1UBgAAgnPyvafox2HJHQcWI7-yJWY2TarQhmKgXoBBieU7vo8-2jlwJgaLhhTJVXG259vrfHzlQdh-feoG0aQfk66B4SAVG3zld-YWK4XbJwHixj0zV1jCr7BI0yDqL44YxEbTlYGd59hYAta4dYyA1dLv9vRIvg-KB8zQdhMCT5VZKVRJyP_K3HAj04KhQVhxJX0ncBNxXlfyjSX2SKpvpFOZjwyPKiaXn09Z_yxr0cuSNEFwE5xzzgM2sc-NqddwCfxMdjbIwLLeeJLtDnQf1YK5Q_8TeBHd0FE4qtY20hHkGS_5cOQMzTV3X3ojAYzRt1mJQptWiT5Y3jC2fjoNDsZ9HxQGo3qfQTpyyrCfolar_ocBk8sSpKRBODg4mFEHYE6HNE9D5-wgzfxYj8Gnao8cZNx2pk8vzbW-6HrpGT0InSjlnw9Bd-Tw61R63TNpCJHyooEdmIeAVZKA6jqSVTdQBYRRail3f7K4ZHDQYU28KmRZFM5878WStqpa7B_3y1KWPN-eXfMWYnzRFrdiHtrlryZrdvpbTqJlOxC0ICbifmHGihk5h7GDHwwNklGAEF161uuTR5Unin2A",
+  "encryptedAt": "2026-12-11T07:43:44.291Z"
+}
