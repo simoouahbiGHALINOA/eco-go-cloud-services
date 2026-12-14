@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-go-cloud-services) | [README](https://github.com/simoouahbiGHALINOA/eco-go-cloud-services#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-go-cloud-services/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## ☁️ Go Cloud Services
+
+**About 🐳:** Go Cloud Services is an ECO-SYS project concept for 🧩 Languages and application stacks, documented in a dedicated repository.
+
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-go-cloud-services/](https://simoouahbighalinoa.github.io/eco-go-cloud-services/)
+
+**Contribute 🐹:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧁
+
+🐙 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
